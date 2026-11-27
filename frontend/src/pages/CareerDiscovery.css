@@ -1,0 +1,636 @@
+.discovery-page {
+  min-height: 100vh;
+  padding: 45px;
+  background: #f6f7fc;
+  color: #25283d;
+}
+
+.discovery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.discovery-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6251ec;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.discovery-header h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.discovery-header p,
+.discovery-section-heading p {
+  color: #7c8297;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.discovery-generate-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 20px;
+  background: #6251ec;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.discovery-generate-btn:hover {
+  background: #5040d5;
+}
+
+.discovery-overview {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 48px;
+}
+
+.readiness-card,
+.overview-stat {
+  padding: 24px;
+  background: white;
+  border: 1px solid #eaebf2;
+  border-radius: 16px;
+}
+
+.readiness-icon,
+.overview-stat-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.readiness-icon,
+.purple {
+  background: #f0edff;
+  color: #6251ec;
+}
+
+.orange {
+  background: #fff2e7;
+  color: #ef913c;
+}
+
+.green {
+  background: #e9f9ef;
+  color: #239b60;
+}
+
+.readiness-card > span,
+.overview-stat > span {
+  font-size: 13px;
+  color: #737990;
+}
+
+.readiness-score {
+  font-size: 34px;
+  font-weight: 750;
+  margin: 12px 0;
+}
+
+.readiness-score span {
+  font-size: 15px;
+  color: #9a9daf;
+}
+
+.readiness-progress,
+.skill-progress-track {
+  height: 8px;
+  background: #ececf4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.readiness-progress div {
+  height: 100%;
+  background: #6251ec;
+  border-radius: 20px;
+}
+
+.readiness-card p,
+.overview-stat p {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #85899c;
+}
+
+.overview-stat h2 {
+  font-size: 29px;
+  margin-top: 12px;
+}
+
+.discovery-section {
+  margin-bottom: 48px;
+}
+
+.discovery-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.discovery-section-heading > div > span {
+  color: #6251ec;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.discovery-section-heading h2 {
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.discovery-text-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: none;
+  color: #6251ec;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.career-match-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.career-match-card,
+.skill-analysis-card,
+.learning-recommendation-card,
+.career-roadmap-card {
+  background: white;
+  border: 1px solid #eaebf2;
+  border-radius: 16px;
+  padding: 23px;
+}
+
+.career-match-card {
+  transition: 0.2s ease;
+}
+
+.career-match-card:hover,
+.learning-recommendation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(40, 35, 100, 0.07);
+}
+
+.career-match-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.career-match-icon,
+.recommendation-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: #f0edff;
+  color: #6251ec;
+  border-radius: 12px;
+}
+
+.match-badge {
+  padding: 7px 10px;
+  background: #ecfdf3;
+  color: #16834b;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 20px;
+}
+
+.career-category {
+  color: #85899c;
+  font-size: 11px;
+}
+
+.career-match-card h3 {
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+.career-match-card > p,
+.learning-recommendation-card p {
+  color: #7c8297;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.career-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 18px 0;
+}
+
+.career-skills span {
+  padding: 7px 9px;
+  background: #f5f5fa;
+  color: #62677b;
+  border-radius: 6px;
+  font-size: 10px;
+}
+
+.career-explore-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0 0;
+  background: none;
+  border: none;
+  color: #6251ec;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.skill-analysis-card {
+  max-width: 850px;
+}
+
+.skill-analysis-header {
+  display: flex;
+  justify-content: space-between;
+  color: #6251ec;
+  margin-bottom: 25px;
+}
+
+.skill-analysis-header h3 {
+  color: #292d42;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.skill-analysis-header p {
+  color: #85899c;
+  font-size: 12px;
+}
+
+.skill-row {
+  margin-bottom: 22px;
+}
+
+.skill-row:last-child {
+  margin-bottom: 0;
+}
+
+.skill-row-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  font-size: 13px;
+}
+
+.skill-status {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.skill-status.have {
+  color: #16834b;
+}
+
+.skill-status.improve {
+  color: #dc8b2e;
+}
+
+.skill-status.learn {
+  color: #6251ec;
+}
+
+.skill-progress-fill {
+  height: 100%;
+  background: #6251ec;
+  border-radius: 20px;
+}
+
+.learning-recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.learning-recommendation-card h3 {
+  font-size: 16px;
+  margin: 17px 0 9px;
+}
+
+.learning-recommendation-card > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 17px;
+  color: #6251ec;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.career-roadmap-card {
+  max-width: 900px;
+}
+
+.roadmap-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.roadmap-item:last-child {
+  padding-bottom: 0;
+}
+
+.roadmap-number {
+  min-width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #f0edff;
+  color: #6251ec;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.roadmap-content {
+  flex: 1;
+}
+
+.roadmap-content h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.roadmap-content p {
+  color: #7c8297;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.roadmap-content span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6251ec;
+  font-size: 11px;
+}
+
+.roadmap-current {
+  padding: 7px 10px;
+  background: #ecfdf3;
+  color: #16834b;
+  border-radius: 20px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.roadmap-connector {
+  position: absolute;
+  left: 20px;
+  top: 45px;
+  bottom: 0;
+  width: 2px;
+  background: #e8e5f7;
+}
+
+.career-insight-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: #f0edff;
+  border: 1px solid #e4dfff;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.career-insight-icon {
+  min-width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: #6251ec;
+  border-radius: 13px;
+}
+
+.career-insight-card > div:nth-child(2) {
+  flex: 1;
+}
+
+.career-insight-card span {
+  color: #6251ec;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.career-insight-card h3 {
+  margin: 7px 0;
+  font-size: 16px;
+}
+
+.career-insight-card p {
+  color: #777d91;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.career-insight-card > svg {
+  color: #6251ec;
+}
+
+.discovery-footer {
+  text-align: center;
+  color: #999daf;
+  font-size: 11px;
+  padding: 15px;
+}
+
+@media (max-width: 1000px) {
+  .discovery-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .career-match-grid,
+  .learning-recommendation-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .discovery-page {
+    padding: 22px 15px;
+  }
+
+  .discovery-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .discovery-header h1 {
+    font-size: 25px;
+  }
+
+  .discovery-overview,
+  .career-match-grid,
+  .learning-recommendation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-current {
+    display: none;
+  }
+
+  .career-insight-card {
+    align-items: flex-start;
+  }
+}
+
+/* Loading state */
+.discovery-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 25px;
+  color: #6251ec;
+  font-size: 14px;
+  background: white;
+  border: 1px solid #eaebf2;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+/* Error state */
+.discovery-error {
+  padding: 18px 22px;
+  margin-bottom: 25px;
+  color: #c0392b;
+  background: #fff0ee;
+  border: 1px solid #ffd5ce;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Loading animation */
+.animate-spin {
+  animation: discovery-spin 1s linear infinite;
+}
+
+@keyframes discovery-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Skill gap explanation */
+.skill-gap-reason {
+  color: #85899c;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+
+/* Roadmap task list */
+.roadmap-task-list {
+  margin-top: 12px;
+  padding-left: 18px;
+}
+
+.roadmap-task-list li {
+  color: #737990;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 5px;
+}
+
+/* AI-generated content disclaimer */
+.discovery-disclaimer {
+  padding: 14px 18px;
+  margin-top: 20px;
+  background: #f0edff;
+  color: #77718f;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.assessment-history {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  background: white;
+  border: 1px solid #eaebf2;
+  border-radius: 12px;
+}
+
+.assessment-history-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6251ec;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.assessment-history-select {
+  min-width: 220px;
+  padding: 11px 14px;
+  border: 1px solid #e5e5ef;
+  border-radius: 8px;
+  background: white;
+  color: #25283d;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+.assessment-history-select:focus {
+  border-color: #6251ec;
+}
+
+@media (max-width: 650px) {
+  .assessment-history {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .assessment-history-select {
+    width: 100%;
+  }
+}

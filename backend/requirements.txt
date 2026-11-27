@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+bcrypt
+python-jose[cryptography]
+pydantic[email]
+requests
+python-multipart
+pypdf
+python-docx
